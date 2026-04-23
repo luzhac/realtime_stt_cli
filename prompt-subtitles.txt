@@ -1,0 +1,4 @@
+Transcribe the spoken audio as accurately as possible.
+The audio may come from a video, meeting, call, livestream, podcast, or screen recording.
+One or more speakers may be present, and some speakers may be quieter than others.
+Keep the transcript in the spoken language.
